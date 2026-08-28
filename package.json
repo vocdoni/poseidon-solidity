@@ -28,7 +28,7 @@
   "devDependencies": {
     "@nomiclabs/hardhat-ethers": "^2.2.2",
     "big-integer": "^1.6.51",
-    "circomlibjs": "^0.0.8",
+    "circomlibjs": "^0.1.7",
     "hardhat": "^2.12.7",
     "hardhat-contract-sizer": "^2.8.0",
     "poseidon-lite": "^0.0.2",
